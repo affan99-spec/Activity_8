@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Pulse - An online magazine template focusing on readability and clean design." />
+  <meta name="author" content="Affan Malik">
+  <title>Pulse — Online Magazine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">P</div>
+        <div>
+          <h1>Pulse</h1>
+          <div class="muted">Daily stories, reviews & long reads</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#topics">Topics</a></li>
+          <li><a href="#subscribe">Subscribe</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO / FEATURED -->
+    <section class="hero" id="featured">
+      <article class="featured">
+        <img src="wave.jpg" alt="Featured story image">
+        <div class="kicker">Long Read</div>
+        <h2>Riding the Waves: Coastal Cities Reimagined</h2>
+        <p class="muted">An in-depth look at how climate, design, and local communities are shaping the future of seaside life. By A. Fernandez • Nov 28, 2025</p>
+        <p style="margin-top:10px;">Coastal cities are reinventing themselves — from resilient architecture to community-led conservation. We visited three cities to see innovative solutions in action.</p>
+      </article>
+
+      <aside class="side-cards">
+        <div class="card">
+          <h3>Culture — Meet the Indie Filmmakers</h3>
+          <p class="muted">A new wave of storytellers creating on small budgets but big ambitions.</p>
+        </div>
+        <div class="card">
+          <h3>Tech — AI and Creative Workflows</h3>
+          <p class="muted">How creators are using AI as a collaborator rather than a tool.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- TOPICS -->
+    <section id="topics" class="topics">
+      <div class="topic">
+        <h4>News</h4>
+        <div class="article-list">
+          <div class="article"><img class="thumb" src="news1.jpg" alt="news"><div><strong>City council approves new green plan</strong><div class="meta">Politics • 2 hours ago</div></div></div>
+          <div class="article"><img class="thumb" src="news2.jpg" alt="news2"><div><strong>Markets rally after positive jobs data</strong><div class="meta">Business • 5 hours ago</div></div></div>
+        </div>
+      </div>
+
+      <div class="topic">
+        <h4>Culture</h4>
+        <div class="article-list">
+          <div class="article"><img class="thumb" src="culture1.jpg" alt="culture"><div><strong>The return of the midnight cinema</strong><div class="meta">Features • Nov 25</div></div></div>
+          <div class="article"><img class="thumb" src="culture2.jpeg" alt="culture2"><div><strong>How vinyl found a second life</strong><div class="meta">Music • Nov 18</div></div></div>
+        </div>
+      </div>
+
+      <div class="topic">
+        <h4>Tech</h4>
+        <div class="article-list">
+          <div class="article"><img class="thumb" src="tech1.jpg" alt="tech"><div><strong>Edge AI: Tiny models, big impact</strong><div class="meta">AI • Nov 20</div></div></div>
+          <div class="article"><img class="thumb" src="tech2.jpg" alt="tech2"><div><strong>Startups to watch in 2026</strong><div class="meta">Startups • Nov 10</div></div></div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SUBSCRIBE / CTA -->
+    <section id="subscribe" style="margin-bottom:18px">
+      <div class="subscribe">
+        <div style="flex:1">
+          <div style="font-weight:700">Get Pulse Weekly — delivered to your inbox</div>
+          <div class="muted" style="font-size:13px">Newsletter with featured stories, picks, and subscriber-only writeups.</div>
+        </div>
+        <form style="display:flex;gap:12px;align-items:center;width:420px;max-width:100%" onsubmit="subscribe(event)">
+          <input type="email" id="email" placeholder="you@example.com" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Simple article grid -->
+    <section>
+      <h3 style="margin-top:0">Latest</h3>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+        <article class="card">
+          <img src="travel.jpg" alt="post" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px">
+          <div class="kicker">Travel</div>
+          <h4 style="margin:8px 0 6px">A weekend with the slow-travel movement</h4>
+          <p class="muted">By R. Gupta • Nov 30 • 6 min read</p>
+        </article>
+
+        <article class="card">
+          <img src="food.jpg" alt="post" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px">
+          <div class="kicker">Food</div>
+          <h4 style="margin:8px 0 6px">Home fermentation: From kraut to kefir</h4>
+          <p class="muted">By L. Park • Nov 29 • 8 min read</p>
+        </article>
+
+        <article class="card">
+          <img src="design.jpg" alt="post" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px">
+          <div class="kicker">Design</div>
+          <h4 style="margin:8px 0 6px">Designing quiet spaces for busy cities</h4>
+          <p class="muted">By S. Rao • Nov 27 • 5 min read</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div class="muted">© Pulse Magazine 2025</div>
+      <div class="social">
+        <div class="pill">Twitter</div>
+        <div class="pill">Instagram</div>
+        <div class="pill">Substack</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function subscribe(e){
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      // This is a demo. Replace with real POST to your backend or a service like Mailchimp.
+      alert('Thanks — ' + email + ' — You\'re subscribed to Pulse Weekly (demo).');
+      document.getElementById('email').value = '';
+    }
+  </script>
+</body>
+</html>
